@@ -79,6 +79,7 @@
       <div class="nav-menu">
         <a href="#platform" data-i18n="nav.platform">Платформа</a>
         <a href="#features" data-i18n="nav.features">Функции</a>
+        <a href="#pricing" data-i18n="nav.pricing">Цени</a>
         <a href="#about" data-i18n="nav.about">За нас</a>
         <a href="#contact" data-i18n="nav.contact">Контакт</a>
         <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
@@ -223,6 +224,91 @@
       </div>
     </section>
 
+    <section class="section-padding" id="pricing">
+      <div class="container section-heading center">
+        <p class="eyebrow dark" data-i18n="home.pricing.eyebrow">Пакети</p>
+        <h2 data-i18n="home.pricing.title">Пакет според бројот на лифтови.</h2>
+        <p data-i18n="home.pricing.text">Изберете пакет според големината на вашата компанија, а секој модул што не е вклучен можете да го купите посебно.</p>
+        <span class="billing-pill" data-i18n="home.pricing.billing">Годишна претплата</span>
+      </div>
+
+      <div class="container pricing-grid">
+          <article class="plan-card">
+            <h3 data-i18n="home.pricing.plans.start.name">Start</h3>
+            <p class="plan-range" data-i18n="home.pricing.plans.start.range">до 100 лифтови</p>
+            <p class="plan-text" data-i18n="home.pricing.plans.start.text">За помали сервисни компании што сакаат ред во месечното одржување.</p>
+            <div class="plan-price">
+              <strong data-i18n="home.pricing.priceOnRequest">Цена по барање</strong>
+              <span data-i18n="home.pricing.billedYearly">се плаќа годишно</span>
+            </div>
+            <p class="plan-includes" data-i18n="home.pricing.plans.start.includes">Вклучено:</p>
+            <ul class="plan-list">
+              <li data-i18n="home.pricing.plans.start.items.elevators">Лифтови, клиенти и згради</li>
+              <li data-i18n="home.pricing.plans.start.items.workOrders">Работни налози и задачи за инженери</li>
+              <li data-i18n="home.pricing.plans.start.items.map">Мапа и локации</li>
+              <li data-i18n="home.pricing.plans.start.items.planning">Планирање на одржување и email потсетници</li>
+              <li data-i18n="home.pricing.plans.start.items.reports">Месечни извештаи</li>
+            </ul>
+            <a class="btn btn-outline plan-cta" href="#contact" data-plan="Start" data-i18n="home.pricing.cta">Побарајте понуда</a>
+          </article>
+          <article class="plan-card featured">
+            <span class="plan-badge" data-i18n="home.pricing.recommended">Препорачано</span>
+            <h3 data-i18n="home.pricing.plans.pro.name">Pro</h3>
+            <p class="plan-range" data-i18n="home.pricing.plans.pro.range">до 500 лифтови</p>
+            <p class="plan-text" data-i18n="home.pricing.plans.pro.text">За компании со повеќе инженери, локации и клиенти.</p>
+            <div class="plan-price">
+              <strong data-i18n="home.pricing.priceOnRequest">Цена по барање</strong>
+              <span data-i18n="home.pricing.billedYearly">се плаќа годишно</span>
+            </div>
+            <p class="plan-includes" data-i18n="home.pricing.plans.pro.includes">Сè од Start, плус:</p>
+            <ul class="plan-list">
+              <li data-i18n="home.pricing.plans.pro.items.sms">SMS известувања</li>
+              <li data-i18n="home.pricing.plans.pro.items.qr">QR кодови и пријава на дефекти</li>
+              <li data-i18n="home.pricing.plans.pro.items.offers">Понуди</li>
+              <li data-i18n="home.pricing.plans.pro.items.analytics">Аналитика</li>
+              <li data-i18n="home.pricing.plans.pro.items.csv">Увоз од CSV</li>
+              <li data-i18n="home.pricing.plans.pro.items.signatures">Потпис на работни налози</li>
+              <li data-i18n="home.pricing.plans.pro.items.newsfeed">Вести за тимот</li>
+            </ul>
+            <a class="btn btn-primary plan-cta" href="#contact" data-plan="Pro" data-i18n="home.pricing.cta">Побарајте понуда</a>
+          </article>
+          <article class="plan-card">
+            <h3 data-i18n="home.pricing.plans.enterprise.name">Enterprise</h3>
+            <p class="plan-range" data-i18n="home.pricing.plans.enterprise.range">над 500 лифтови</p>
+            <p class="plan-text" data-i18n="home.pricing.plans.enterprise.text">За големи компании со 1.000+ лифтови и повеќе тимови на терен.</p>
+            <div class="plan-price">
+              <strong data-i18n="home.pricing.priceOnRequest">Цена по барање</strong>
+              <span data-i18n="home.pricing.billedYearly">се плаќа годишно</span>
+            </div>
+            <p class="plan-includes" data-i18n="home.pricing.plans.enterprise.includes">Сè од Pro, плус:</p>
+            <ul class="plan-list">
+              <li data-i18n="home.pricing.plans.enterprise.items.workCars">Службени возила</li>
+              <li data-i18n="home.pricing.plans.enterprise.items.gps">GPS следење на возилата</li>
+              <li data-i18n="home.pricing.plans.enterprise.items.config">Вклучување и исклучување модули по компанија</li>
+            </ul>
+            <a class="btn btn-outline plan-cta" href="#contact" data-plan="Enterprise" data-i18n="home.pricing.cta">Побарајте понуда</a>
+          </article>
+      </div>
+
+      <div class="container addons-card">
+        <div>
+          <h3 data-i18n="home.pricing.addons.title">Дополнителни модули</h3>
+          <p data-i18n="home.pricing.addons.text">Секој модул може да се додаде на кој било пакет, со посебна годишна цена.</p>
+        </div>
+        <ul class="addons-list">
+            <li data-i18n="home.pricing.addons.items.sms">SMS известувања</li>
+            <li data-i18n="home.pricing.addons.items.qr">QR кодови и пријава на дефекти</li>
+            <li data-i18n="home.pricing.addons.items.offers">Понуди</li>
+            <li data-i18n="home.pricing.addons.items.analytics">Аналитика</li>
+            <li data-i18n="home.pricing.addons.items.csv">Увоз од CSV</li>
+            <li data-i18n="home.pricing.addons.items.signatures">Потпис на работни налози</li>
+            <li data-i18n="home.pricing.addons.items.newsfeed">Вести за тимот</li>
+            <li data-i18n="home.pricing.addons.items.workCars">Службени возила</li>
+            <li data-i18n="home.pricing.addons.items.gps">GPS следење</li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section-padding cta-band">
       <div class="container cta-card">
         <div>
@@ -307,6 +393,7 @@
       </div>
       <div class="footer-links">
         <a href="#platform" data-i18n="nav.platform">Платформа</a>
+        <a href="#pricing" data-i18n="nav.pricing">Цени</a>
         <a href="https://app.signalplus.click" data-i18n="nav.demo" target="_blank" rel="noopener">Демо</a>
         <a href="#contact" data-i18n="nav.contact">Контакт</a>
       </div>

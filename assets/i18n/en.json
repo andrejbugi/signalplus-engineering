@@ -25,6 +25,7 @@
   "nav": {
     "platform": "Platform",
     "features": "Features",
+    "pricing": "Pricing",
     "about": "About",
     "contact": "Contact",
     "demo": "Demo"
@@ -97,6 +98,73 @@
         "reports": {
           "title": "Reports and overviews",
           "text": "Monthly reports, engineer activity, and maintenance status for management."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "A package for every fleet size.",
+      "text": "Pick a package by the number of elevators you maintain, and buy any module it doesn't include separately.",
+      "billing": "Yearly subscription",
+      "priceOnRequest": "Price on request",
+      "billedYearly": "billed yearly",
+      "recommended": "Recommended",
+      "cta": "Request an offer",
+      "prefill": "We're interested in the {plan} package. Number of elevators: ",
+      "plans": {
+        "start": {
+          "name": "Start",
+          "range": "Up to 100 elevators",
+          "text": "For smaller service companies that want monthly maintenance under control.",
+          "includes": "Included:",
+          "items": {
+            "elevators": "Elevators, clients and buildings",
+            "workOrders": "Work orders and engineer tasks",
+            "map": "Map and locations",
+            "planning": "Maintenance planning and email reminders",
+            "reports": "Monthly reports"
+          }
+        },
+        "pro": {
+          "name": "Pro",
+          "range": "Up to 500 elevators",
+          "text": "For companies with more engineers, locations and clients.",
+          "includes": "Everything in Start, plus:",
+          "items": {
+            "sms": "SMS notifications",
+            "qr": "QR codes and incident reports",
+            "offers": "Offers",
+            "analytics": "Analytics",
+            "csv": "CSV import",
+            "signatures": "Work order signatures",
+            "newsfeed": "Team newsfeed"
+          }
+        },
+        "enterprise": {
+          "name": "Enterprise",
+          "range": "500+ elevators",
+          "text": "For large companies with 1,000+ elevators and several field teams.",
+          "includes": "Everything in Pro, plus:",
+          "items": {
+            "workCars": "Work cars",
+            "gps": "GPS tracking for work cars",
+            "config": "Modules switched on or off per company"
+          }
+        }
+      },
+      "addons": {
+        "title": "Add-on modules",
+        "text": "Any module can be added to any package for its own yearly price.",
+        "items": {
+          "sms": "SMS notifications",
+          "qr": "QR codes and incident reports",
+          "offers": "Offers",
+          "analytics": "Analytics",
+          "csv": "CSV import",
+          "signatures": "Work order signatures",
+          "newsfeed": "Team newsfeed",
+          "workCars": "Work cars",
+          "gps": "GPS tracking"
         }
       }
     },
