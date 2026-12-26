@@ -35,6 +35,7 @@ Includes:
 - Hero section
 - Product/service explanation
 - Main benefits and modules
+- Pricing packages (Start, Pro, Enterprise by number of elevators, billed yearly) and add-on modules sold separately
 - About us section
 - Contact form for purchase inquiries
 - CTA buttons for **„Пробај го демото“ / “Try out the demo”** and **„Купи софтвер“ / “Buy software”**
@@ -143,6 +144,7 @@ Currently:
 - It validates the form
 - It posts purchase inquiries to `https://enquiries.signalplus.click/contact`
 - It sends the form as `FormData` with the fields `name`, `company`, `email`, `phone`, and `message`
+- A package's "Request an offer" button fills the empty message field with the package name
 - After a successful request, it stores `signalplus-contact-sent-at` in `localStorage` and blocks another request from the same browser for 7 days
 
 ## Future Improvements
@@ -151,6 +153,6 @@ Possible next steps:
 - Add more languages such as Albanian or Serbian
 - Add animated product screenshots or dashboard mockups
 - Expand the demo page
-- Add pricing/packages section
+- Replace "Price on request" with real package and add-on prices once they are set
 - Add testimonials or client case studies
 - Connect the website to the main SaaS application

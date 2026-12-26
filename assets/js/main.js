@@ -301,3 +301,16 @@ if (contactForm && formStatus) {
     }
   });
 }
+
+document.querySelectorAll('.plan-cta[data-plan]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const messageField = document.querySelector('#message');
+
+    if (!messageField || messageField.value.trim()) {
+      return;
+    }
+
+    const template = getTranslation('home.pricing.prefill', 'Заинтересирани сме за пакетот {plan}. Број на лифтови: ');
+    messageField.value = template.replace('{plan}', button.dataset.plan);
+  });
+});
